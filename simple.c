@@ -8,7 +8,7 @@
 #include <string.h>
 
 /**
- * 3738. 替换至多一个元素后最长非递减子数组
+ * 3545. 不同字符数量最多为 K 时的最少删除数
  * @param s
  * @param k
  * @return
