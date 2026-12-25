@@ -24,7 +24,6 @@ set(CMAKE_CXX_SIMULATE_VERSION "")
 set(CMAKE_CXX_COMPILER_ARCHITECTURE_ID "x86_64")
 
 
-
 set(CMAKE_AR "D:/programmfiles/CLion 2025.3.1/bin/mingw/bin/ar.exe")
 set(CMAKE_CXX_COMPILER_AR "D:/programmfiles/CLion 2025.3.1/bin/mingw/bin/gcc-ar.exe")
 set(CMAKE_RANLIB "D:/programmfiles/CLion 2025.3.1/bin/mingw/bin/ranlib.exe")
@@ -50,12 +49,12 @@ set(CMAKE_CXX_SOURCE_FILE_EXTENSIONS C;M;c++;cc;cpp;cxx;m;mm;mpp;CPP;ixx;cppm;cc
 set(CMAKE_CXX_IGNORE_EXTENSIONS inl;h;hpp;HPP;H;o;O;obj;OBJ;def;DEF;rc;RC)
 
 foreach (lang IN ITEMS C OBJC OBJCXX)
-  if (CMAKE_${lang}_COMPILER_ID_RUN)
-    foreach(extension IN LISTS CMAKE_${lang}_SOURCE_FILE_EXTENSIONS)
-      list(REMOVE_ITEM CMAKE_CXX_SOURCE_FILE_EXTENSIONS ${extension})
-    endforeach()
-  endif()
-endforeach()
+    if (CMAKE_${lang}_COMPILER_ID_RUN)
+        foreach (extension IN LISTS CMAKE_${lang}_SOURCE_FILE_EXTENSIONS)
+            list(REMOVE_ITEM CMAKE_CXX_SOURCE_FILE_EXTENSIONS ${extension})
+        endforeach ()
+    endif ()
+endforeach ()
 
 set(CMAKE_CXX_LINKER_PREFERENCE 30)
 set(CMAKE_CXX_LINKER_PREFERENCE_PROPAGATES 1)
@@ -69,25 +68,22 @@ set(CMAKE_CXX_COMPILER_ABI "")
 set(CMAKE_CXX_BYTE_ORDER "LITTLE_ENDIAN")
 set(CMAKE_CXX_LIBRARY_ARCHITECTURE "")
 
-if(CMAKE_CXX_SIZEOF_DATA_PTR)
-  set(CMAKE_SIZEOF_VOID_P "${CMAKE_CXX_SIZEOF_DATA_PTR}")
-endif()
+if (CMAKE_CXX_SIZEOF_DATA_PTR)
+    set(CMAKE_SIZEOF_VOID_P "${CMAKE_CXX_SIZEOF_DATA_PTR}")
+endif ()
 
-if(CMAKE_CXX_COMPILER_ABI)
-  set(CMAKE_INTERNAL_PLATFORM_ABI "${CMAKE_CXX_COMPILER_ABI}")
-endif()
+if (CMAKE_CXX_COMPILER_ABI)
+    set(CMAKE_INTERNAL_PLATFORM_ABI "${CMAKE_CXX_COMPILER_ABI}")
+endif ()
 
-if(CMAKE_CXX_LIBRARY_ARCHITECTURE)
-  set(CMAKE_LIBRARY_ARCHITECTURE "")
-endif()
+if (CMAKE_CXX_LIBRARY_ARCHITECTURE)
+    set(CMAKE_LIBRARY_ARCHITECTURE "")
+endif ()
 
 set(CMAKE_CXX_CL_SHOWINCLUDES_PREFIX "")
-if(CMAKE_CXX_CL_SHOWINCLUDES_PREFIX)
-  set(CMAKE_CL_SHOWINCLUDES_PREFIX "${CMAKE_CXX_CL_SHOWINCLUDES_PREFIX}")
-endif()
-
-
-
+if (CMAKE_CXX_CL_SHOWINCLUDES_PREFIX)
+    set(CMAKE_CL_SHOWINCLUDES_PREFIX "${CMAKE_CXX_CL_SHOWINCLUDES_PREFIX}")
+endif ()
 
 
 set(CMAKE_CXX_IMPLICIT_INCLUDE_DIRECTORIES "D:/programmfiles/CLion 2025.3.1/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++;D:/programmfiles/CLion 2025.3.1/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32;D:/programmfiles/CLion 2025.3.1/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/backward;D:/programmfiles/CLion 2025.3.1/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include;D:/programmfiles/CLion 2025.3.1/bin/mingw/include;D:/programmfiles/CLion 2025.3.1/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include-fixed;D:/programmfiles/CLion 2025.3.1/bin/mingw/x86_64-w64-mingw32/include")

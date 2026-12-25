@@ -1,15 +1,12 @@
-
 ---
 events:
-  -
-    kind: "message-v1"
+  - kind: "message-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineSystem.cmake:212 (message)"
       - "CMakeLists.txt:2 (project)"
     message: |
       The system is: Windows - 10.0.26200 - AMD64
-  -
-    kind: "find-v1"
+  - kind: "find-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeMinGWFindMake.cmake:5 (find_program)"
       - "CMakeLists.txt:2 (project)"
@@ -66,8 +63,7 @@ events:
         - "D:\\programmfiles\\Microsoft VS Code\\bin"
         - "D:\\programmfiles\\PyCharm Community Edition 2025.2.6\\bin"
         - "D:\\programmfiles\\CLion 2025.3.1\\bin\\ninja\\win\\x64"
-  -
-    kind: "find-v1"
+  - kind: "find-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCompiler.cmake:63 (find_program)"
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:64 (_cmake_find_compiler)"
@@ -130,8 +126,7 @@ events:
         - "D:\\programmfiles\\Microsoft VS Code\\bin"
         - "D:\\programmfiles\\PyCharm Community Edition 2025.2.6\\bin"
         - "D:\\programmfiles\\CLion 2025.3.1\\bin\\ninja\\win\\x64"
-  -
-    kind: "find-v1"
+  - kind: "find-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
@@ -172,8 +167,7 @@ events:
         - "D:\\programmfiles\\Microsoft VS Code\\bin"
         - "D:\\programmfiles\\PyCharm Community Edition 2025.2.6\\bin"
         - "D:\\programmfiles\\CLion 2025.3.1\\bin\\ninja\\win\\x64"
-  -
-    kind: "message-v1"
+  - kind: "message-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
@@ -193,9 +187,8 @@ events:
       
       The C compiler identification is GNU, found in:
         D:/workspace/cworkspace/demo/cmake-build-debug/CMakeFiles/4.1.2/CompilerIdC/a.exe
-      
-  -
-    kind: "find-v1"
+
+  - kind: "find-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
@@ -249,8 +242,7 @@ events:
         - "D:\\programmfiles\\Microsoft VS Code\\bin"
         - "D:\\programmfiles\\PyCharm Community Edition 2025.2.6\\bin"
         - "D:\\programmfiles\\CLion 2025.3.1\\bin\\ninja\\win\\x64"
-  -
-    kind: "find-v1"
+  - kind: "find-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
@@ -304,8 +296,7 @@ events:
         - "D:\\programmfiles\\Microsoft VS Code\\bin"
         - "D:\\programmfiles\\PyCharm Community Edition 2025.2.6\\bin"
         - "D:\\programmfiles\\CLion 2025.3.1\\bin\\ninja\\win\\x64"
-  -
-    kind: "find-v1"
+  - kind: "find-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
@@ -359,8 +350,7 @@ events:
         - "D:\\programmfiles\\Microsoft VS Code\\bin"
         - "D:\\programmfiles\\PyCharm Community Edition 2025.2.6\\bin"
         - "D:\\programmfiles\\CLion 2025.3.1\\bin\\ninja\\win\\x64"
-  -
-    kind: "find-v1"
+  - kind: "find-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
@@ -414,8 +404,7 @@ events:
         - "D:\\programmfiles\\Microsoft VS Code\\bin"
         - "D:\\programmfiles\\PyCharm Community Edition 2025.2.6\\bin"
         - "D:\\programmfiles\\CLion 2025.3.1\\bin\\ninja\\win\\x64"
-  -
-    kind: "find-v1"
+  - kind: "find-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
@@ -469,8 +458,7 @@ events:
         - "D:\\programmfiles\\Microsoft VS Code\\bin"
         - "D:\\programmfiles\\PyCharm Community Edition 2025.2.6\\bin"
         - "D:\\programmfiles\\CLion 2025.3.1\\bin\\ninja\\win\\x64"
-  -
-    kind: "find-v1"
+  - kind: "find-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
@@ -524,8 +512,7 @@ events:
         - "D:\\programmfiles\\Microsoft VS Code\\bin"
         - "D:\\programmfiles\\PyCharm Community Edition 2025.2.6\\bin"
         - "D:\\programmfiles\\CLion 2025.3.1\\bin\\ninja\\win\\x64"
-  -
-    kind: "find-v1"
+  - kind: "find-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
@@ -579,8 +566,7 @@ events:
         - "D:\\programmfiles\\Microsoft VS Code\\bin"
         - "D:\\programmfiles\\PyCharm Community Edition 2025.2.6\\bin"
         - "D:\\programmfiles\\CLion 2025.3.1\\bin\\ninja\\win\\x64"
-  -
-    kind: "find-v1"
+  - kind: "find-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
@@ -634,8 +620,7 @@ events:
         - "D:\\programmfiles\\Microsoft VS Code\\bin"
         - "D:\\programmfiles\\PyCharm Community Edition 2025.2.6\\bin"
         - "D:\\programmfiles\\CLion 2025.3.1\\bin\\ninja\\win\\x64"
-  -
-    kind: "find-v1"
+  - kind: "find-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
@@ -689,8 +674,7 @@ events:
         - "D:\\programmfiles\\Microsoft VS Code\\bin"
         - "D:\\programmfiles\\PyCharm Community Edition 2025.2.6\\bin"
         - "D:\\programmfiles\\CLion 2025.3.1\\bin\\ninja\\win\\x64"
-  -
-    kind: "find-v1"
+  - kind: "find-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
@@ -744,8 +728,7 @@ events:
         - "D:\\programmfiles\\Microsoft VS Code\\bin"
         - "D:\\programmfiles\\PyCharm Community Edition 2025.2.6\\bin"
         - "D:\\programmfiles\\CLion 2025.3.1\\bin\\ninja\\win\\x64"
-  -
-    kind: "find-v1"
+  - kind: "find-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
@@ -843,8 +826,7 @@ events:
         - "D:\\programmfiles\\Microsoft VS Code\\bin"
         - "D:\\programmfiles\\PyCharm Community Edition 2025.2.6\\bin"
         - "D:\\programmfiles\\CLion 2025.3.1\\bin\\ninja\\win\\x64"
-  -
-    kind: "find-v1"
+  - kind: "find-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
@@ -1036,8 +1018,7 @@ events:
         - "D:\\programmfiles\\Microsoft VS Code\\bin"
         - "D:\\programmfiles\\PyCharm Community Edition 2025.2.6\\bin"
         - "D:\\programmfiles\\CLion 2025.3.1\\bin\\ninja\\win\\x64"
-  -
-    kind: "find-v1"
+  - kind: "find-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/Compiler/GNU-FindBinUtils.cmake:30 (find_program)"
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
@@ -1229,8 +1210,7 @@ events:
         - "D:\\programmfiles\\Microsoft VS Code\\bin"
         - "D:\\programmfiles\\PyCharm Community Edition 2025.2.6\\bin"
         - "D:\\programmfiles\\CLion 2025.3.1\\bin\\ninja\\win\\x64"
-  -
-    kind: "find-v1"
+  - kind: "find-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCompiler.cmake:54 (find_program)"
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:69 (_cmake_find_compiler)"
@@ -1278,8 +1258,7 @@ events:
         - "D:\\programmfiles\\Microsoft VS Code\\bin"
         - "D:\\programmfiles\\PyCharm Community Edition 2025.2.6\\bin"
         - "D:\\programmfiles\\CLion 2025.3.1\\bin\\ninja\\win\\x64"
-  -
-    kind: "find-v1"
+  - kind: "find-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
@@ -1320,8 +1299,7 @@ events:
         - "D:\\programmfiles\\Microsoft VS Code\\bin"
         - "D:\\programmfiles\\PyCharm Community Edition 2025.2.6\\bin"
         - "D:\\programmfiles\\CLion 2025.3.1\\bin\\ninja\\win\\x64"
-  -
-    kind: "message-v1"
+  - kind: "message-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
@@ -1341,9 +1319,8 @@ events:
       
       The CXX compiler identification is GNU, found in:
         D:/workspace/cworkspace/demo/cmake-build-debug/CMakeFiles/4.1.2/CompilerIdCXX/a.exe
-      
-  -
-    kind: "find-v1"
+
+  - kind: "find-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
@@ -1535,8 +1512,7 @@ events:
         - "D:\\programmfiles\\Microsoft VS Code\\bin"
         - "D:\\programmfiles\\PyCharm Community Edition 2025.2.6\\bin"
         - "D:\\programmfiles\\CLion 2025.3.1\\bin\\ninja\\win\\x64"
-  -
-    kind: "find-v1"
+  - kind: "find-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/Compiler/GNU-FindBinUtils.cmake:30 (find_program)"
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
@@ -1728,8 +1704,7 @@ events:
         - "D:\\programmfiles\\Microsoft VS Code\\bin"
         - "D:\\programmfiles\\PyCharm Community Edition 2025.2.6\\bin"
         - "D:\\programmfiles\\CLion 2025.3.1\\bin\\ninja\\win\\x64"
-  -
-    kind: "find-v1"
+  - kind: "find-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/Platform/Windows-GNU.cmake:167 (enable_language)"
@@ -1804,8 +1779,7 @@ events:
         - "C:/Program Files (x86)"
         - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64"
         - "C:/Program Files (x86)/demo"
-  -
-    kind: "try_compile-v1"
+  - kind: "try_compile-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
@@ -1883,10 +1857,9 @@ events:
         D:\\PROGRA~1\\CLION2~1.1\\bin\\mingw\\bin\\ar.exe qc CMakeFiles\\cmTC_0743e.dir/objects.a @CMakeFiles\\cmTC_0743e.dir\\objects1.rsp
         D:\\PROGRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe  -v -Wl,-v -Wl,--whole-archive CMakeFiles\\cmTC_0743e.dir/objects.a -Wl,--no-whole-archive -o cmTC_0743e.exe -Wl,--out-implib,libcmTC_0743e.dll.a -Wl,--major-image-version,0,--minor-image-version,0
         mingw32-make[1]: Leaving directory 'D:/workspace/cworkspace/demo/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-xuojg9'
-        
+
       exitCode: 0
-  -
-    kind: "message-v1"
+  - kind: "message-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:217 (message)"
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
@@ -1905,10 +1878,9 @@ events:
         collapse include dir [D:/programmfiles/CLion 2025.3.1/bin/mingw/bin/../lib/gcc/x86_64-w64-mingw32/13.1.0/include-fixed] ==> [D:/programmfiles/CLion 2025.3.1/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include-fixed]
         collapse include dir [D:/programmfiles/CLion 2025.3.1/bin/mingw/bin/../lib/gcc/x86_64-w64-mingw32/13.1.0/../../../../x86_64-w64-mingw32/include] ==> [D:/programmfiles/CLion 2025.3.1/bin/mingw/x86_64-w64-mingw32/include]
         implicit include dirs: [D:/programmfiles/CLion 2025.3.1/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include;D:/programmfiles/CLion 2025.3.1/bin/mingw/include;D:/programmfiles/CLion 2025.3.1/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include-fixed;D:/programmfiles/CLion 2025.3.1/bin/mingw/x86_64-w64-mingw32/include]
-      
-      
-  -
-    kind: "message-v1"
+
+
+  - kind: "message-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
@@ -1997,10 +1969,9 @@ events:
         implicit objs: []
         implicit dirs: []
         implicit fwks: []
-      
-      
-  -
-    kind: "message-v1"
+
+
+  - kind: "message-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/Internal/CMakeDetermineLinkerId.cmake:36 (message)"
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
@@ -2009,8 +1980,7 @@ events:
     message: |
       Running the C compiler's linker: "D:/programmfiles/CLion 2025.3.1/bin/mingw/bin/ld.exe" "-v"
       GNU ld (GNU Binutils) 2.40
-  -
-    kind: "try_compile-v1"
+  - kind: "try_compile-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
@@ -2095,10 +2065,9 @@ events:
         D:\\PROGRA~1\\CLION2~1.1\\bin\\mingw\\bin\\ar.exe qc CMakeFiles\\cmTC_c9f75.dir/objects.a @CMakeFiles\\cmTC_c9f75.dir\\objects1.rsp
         D:\\PROGRA~1\\CLION2~1.1\\bin\\mingw\\bin\\G__~1.EXE  -v -Wl,-v -Wl,--whole-archive CMakeFiles\\cmTC_c9f75.dir/objects.a -Wl,--no-whole-archive -o cmTC_c9f75.exe -Wl,--out-implib,libcmTC_c9f75.dll.a -Wl,--major-image-version,0,--minor-image-version,0
         mingw32-make[1]: Leaving directory 'D:/workspace/cworkspace/demo/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-nbjikk'
-        
+
       exitCode: 0
-  -
-    kind: "message-v1"
+  - kind: "message-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:217 (message)"
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
@@ -2123,10 +2092,9 @@ events:
         collapse include dir [D:/programmfiles/CLion 2025.3.1/bin/mingw/bin/../lib/gcc/x86_64-w64-mingw32/13.1.0/include-fixed] ==> [D:/programmfiles/CLion 2025.3.1/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include-fixed]
         collapse include dir [D:/programmfiles/CLion 2025.3.1/bin/mingw/bin/../lib/gcc/x86_64-w64-mingw32/13.1.0/../../../../x86_64-w64-mingw32/include] ==> [D:/programmfiles/CLion 2025.3.1/bin/mingw/x86_64-w64-mingw32/include]
         implicit include dirs: [D:/programmfiles/CLion 2025.3.1/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++;D:/programmfiles/CLion 2025.3.1/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32;D:/programmfiles/CLion 2025.3.1/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/backward;D:/programmfiles/CLion 2025.3.1/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include;D:/programmfiles/CLion 2025.3.1/bin/mingw/include;D:/programmfiles/CLion 2025.3.1/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include-fixed;D:/programmfiles/CLion 2025.3.1/bin/mingw/x86_64-w64-mingw32/include]
-      
-      
-  -
-    kind: "message-v1"
+
+
+  - kind: "message-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
@@ -2221,10 +2189,9 @@ events:
         implicit objs: []
         implicit dirs: []
         implicit fwks: []
-      
-      
-  -
-    kind: "message-v1"
+
+
+  - kind: "message-v1"
     backtrace:
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/Internal/CMakeDetermineLinkerId.cmake:36 (message)"
       - "D:/programmfiles/CLion 2025.3.1/bin/cmake/win/x64/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"

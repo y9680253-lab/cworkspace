@@ -22,7 +22,6 @@ set(CMAKE_C_SIMULATE_VERSION "")
 set(CMAKE_C_COMPILER_ARCHITECTURE_ID "x86_64")
 
 
-
 set(CMAKE_AR "D:/programmfiles/CLion 2025.3.1/bin/mingw/bin/ar.exe")
 set(CMAKE_C_COMPILER_AR "D:/programmfiles/CLion 2025.3.1/bin/mingw/bin/gcc-ar.exe")
 set(CMAKE_RANLIB "D:/programmfiles/CLion 2025.3.1/bin/mingw/bin/ranlib.exe")
@@ -57,25 +56,22 @@ set(CMAKE_C_COMPILER_ABI "")
 set(CMAKE_C_BYTE_ORDER "LITTLE_ENDIAN")
 set(CMAKE_C_LIBRARY_ARCHITECTURE "")
 
-if(CMAKE_C_SIZEOF_DATA_PTR)
-  set(CMAKE_SIZEOF_VOID_P "${CMAKE_C_SIZEOF_DATA_PTR}")
-endif()
+if (CMAKE_C_SIZEOF_DATA_PTR)
+    set(CMAKE_SIZEOF_VOID_P "${CMAKE_C_SIZEOF_DATA_PTR}")
+endif ()
 
-if(CMAKE_C_COMPILER_ABI)
-  set(CMAKE_INTERNAL_PLATFORM_ABI "${CMAKE_C_COMPILER_ABI}")
-endif()
+if (CMAKE_C_COMPILER_ABI)
+    set(CMAKE_INTERNAL_PLATFORM_ABI "${CMAKE_C_COMPILER_ABI}")
+endif ()
 
-if(CMAKE_C_LIBRARY_ARCHITECTURE)
-  set(CMAKE_LIBRARY_ARCHITECTURE "")
-endif()
+if (CMAKE_C_LIBRARY_ARCHITECTURE)
+    set(CMAKE_LIBRARY_ARCHITECTURE "")
+endif ()
 
 set(CMAKE_C_CL_SHOWINCLUDES_PREFIX "")
-if(CMAKE_C_CL_SHOWINCLUDES_PREFIX)
-  set(CMAKE_CL_SHOWINCLUDES_PREFIX "${CMAKE_C_CL_SHOWINCLUDES_PREFIX}")
-endif()
-
-
-
+if (CMAKE_C_CL_SHOWINCLUDES_PREFIX)
+    set(CMAKE_CL_SHOWINCLUDES_PREFIX "${CMAKE_C_CL_SHOWINCLUDES_PREFIX}")
+endif ()
 
 
 set(CMAKE_C_IMPLICIT_INCLUDE_DIRECTORIES "D:/programmfiles/CLion 2025.3.1/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include;D:/programmfiles/CLion 2025.3.1/bin/mingw/include;D:/programmfiles/CLion 2025.3.1/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include-fixed;D:/programmfiles/CLion 2025.3.1/bin/mingw/x86_64-w64-mingw32/include")

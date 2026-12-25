@@ -1,6 +1,5 @@
 open
 
-
 read
 
 write
