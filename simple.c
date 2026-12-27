@@ -8,6 +8,46 @@
 #include <string.h>
 
 /**
+ * 3842. 切换打开灯泡
+ * @param bulbs
+ * @param bulbsSize
+ * @param returnSize
+ * @return
+ */
+int *toggleLightBulbs(int *bulbs, int bulbsSize, int *returnSize) {
+    int switchs[100] = {0};
+    for (int i = 0; i < bulbsSize; ++i) {
+        switchs[bulbs[i] - 1] = !switchs[bulbs[i] - 1];
+    }
+    int *res = (int *) malloc(sizeof(int) * 100);
+    int index = 0;
+    for (int i = 0; i < 100; ++i) {
+        if (switchs[i] == 1) {
+            res[index++] = i + 1;
+        }
+    }
+    *returnSize = index;
+    return res;
+}
+
+/**
+ * 3894. 交通信号灯的颜色
+ * @param timer
+ * @return
+ */
+char *trafficSignal(int timer) {
+    if (timer == 0) {
+        return "Green";
+    } else if (timer == 30) {
+        return "Orange";
+    } else if (30 < timer && timer <= 90) {
+        return "Red";
+    } else {
+        return "Invalid";
+    }
+}
+
+/**
  * 3545. 不同字符数量最多为 K 时的最少删除数
  * @param s
  * @param k

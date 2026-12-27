@@ -12,4 +12,5 @@ extern bool isPrefixString_1844(char *s, char **words, int wordsSize);
 extern int firstMatchingIndex_3884(char *s);
 
 extern int minDeletion(char *s, int k);
+extern char *trafficSignal(int timer);
 #endif //C_DEMO_SIMPLE_H
